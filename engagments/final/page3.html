@@ -3,32 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Advantage and Disadvantage of EVs</title>
+    <title>Electric Vehicles Survey Form</title>
     <link rel="stylesheet" href="final.css">
 </head>
 <body>
     <header>
-        <h1>Advantage and Disadvantage of EVs</h1>
+        <h1>Electric Vehicles Survey Form</h1>
     </header>
      <nav>
         <a href="home.html">Home</a>
         <a href="page1.html">Introduction</a>
         <a href="page2.html">Types of EVs</a>
-        <a href="page3.html">EVs Comparison</a>
-        <a href="page4.html">Advantages and Disadvantages</a>
+        <a href="page3.html">Survey</a>
+        <a href="page4.html">EVs Comparison</a>
         <a href="page5.html">Future of EVs</a>
+        
     </nav>
+
     <main>
-        <h2>Advantage</h2>
-        <p></p>
-        <h2>Disadvantage</h2>
-        <p></p>
+ <div id="message"></div>
+        <form action="formprocessing.html" method="post" id="myForm">
+            <fieldset>
+            <legend>Survey Questions</legend>
+            <div class="check-row">
+                 <div class="spacer">1. How familiar are you with electric vehicles (EVs)?</div>
+
+                <label for="veryfamiliar">Very familiar:</label>
+                <input id="veryfamiliar" type="radio" name="familarity" value="veryfamiliar">
+                
+                <label for="somewhat">Somewhat familiar:</label>
+                <input id="somewhat" type="radio" name="familarity" value="somewhat">
+                
+                <label for="not">Not familiar:</label>
+                <input id="not" type="radio" name="familarity" value="not">
+                
+            </div>
+                <div class="check-row">
+                <div class="spacer">2. Would you consider owning an EV in the future?</div>
+
+                <label for="yes">Yes:</label>
+                <input id="yes" type="radio" name="ownership" value="yes">
+                
+                <label for="no">No:</label>
+                <input id="no" type="radio" name="ownership" value="no">
+                
+                <label for="maybe">Maybe:</label>
+                <input id="maybe" type="radio" name="ownership" value="maybe">
+                
+            </div>
+          
+            <div class="check-row">
+                  <div class="spacer">3. What might concern you about owning an EV? Choose all that apply.</div>
+
+                 <label for="price">Price</label>
+                <input id="price" type="checkbox" name="concern" value="price">
+                 
+                <label for="range">Driving range</label>
+                <input id="range" type="checkbox" name="concern" value="range">
+                 
+                <label for="charging">Charging stations</label>
+                <input id="charging" type="checkbox" name="concern" value="charging">
+                
+                <label for="none">None</label>
+                <input id="none" type="checkbox" name="concern" value="None">
+            </div>
+            <div class="form-row">
+                <label for="about">Are Electric Vehicles the Most Efficient Type of Vehicle to Own:</label>
+                <textarea name="about" id="about" rows="6" cols="40" placeholder="Write your answer here!"></textarea> 
+            </div>
+            <div class="form-row">
+                <label for="comment">Do you want to own an electric vehicles in the future?:</label>
+                <textarea name="comment" id="comment" rows="6" cols="40" placeholder="Write your answer here!"></textarea> 
+            </div>
+            
+            <div class="form-row">
+                <div class="spacer"></div>
+
+                <input type="submit">
+            </div>
+            </fieldset>
+            </form>
+
 
     </main>
-    <figure>
-        <img src="media/evspage3.jpg" alt="EVs">
-        <figcaption>Electric Vehicles</figcaption>
-    </figure>
-    
+    <footer>
+        <p>&copy;2026 Sovanna Som</p>
+    </footer>
 </body>
 </html>

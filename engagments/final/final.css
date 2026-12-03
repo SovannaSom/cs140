@@ -1,22 +1,26 @@
 body{
     font-family: Arial, Helvetica, sans-serif;
-    background-color: aqua;
+    background-color: rgb(248, 237, 217);
 }
 
-/* homepage */
+
 body{
     font-family: Arial, Helvetica, sans-serif;
 }
 h1{
-    background-color: rgb(38, 149, 112);
+    background-color: rgb(241, 157, 13);
     margin: 0;
+    padding: 20px;
 }
 nav a {
     display: block;
-    width: 100px;
-    padding: 5px 5px;
-    background-color: rgb(175, 235, 211);
-    color:green;
+    width: 100%;
+    padding: 5px 15px;
+    background-color: rgb(239, 214, 148);
+    color:rgb(67, 45, 5);
+    border-bottom: 1px solid black;
+    text-decoration: none;
+    text-align: left;
 
 }
 nav{
@@ -25,40 +29,313 @@ nav{
     justify-content: space-evenly;
 }
 nav a:hover{
-    background-color: rgb(61, 206, 83);
+    background-color: white;
 }
 
+/* homepage */
 
-
-.parent{
+main{
     display: flex;
-    gap: 20px;
+    gap: 10px;
+    justify-content: space-between;
+   
 }
 aside{
-    width: 300px;
+    width: 100%;
 }
 
 .mommy{
+    width: 100%;
+    display:flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    
+
+}
+
+/* page1 */
+main{
+    display: flex;
+    gap: 20px;
+}
+.p1{
+   width: 100%; 
+}
+
+.pic1{
+    width: 100%;
     display:flex;
     flex-direction: row;
     flex-wrap: wrap;
     gap: 10px;
     justify-content: space-between;
 }
-.sister{
-    border: 1px solid rgb(11, 235, 70);
-    box-shadow: 3px 3px 2px rgba(180, 180, 180, 0.5);
-    margin: 10px;
-    background-color: rgb(49, 238, 203);
-    width: 200px;
+
+/* page2 */
+.parent2{
+    display: flex;
 }
-.mommy img {
+.sidebar{
+    width: 30%;
+}
+.sidebar img{
     width: 100%;
 }
-.father{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+ul {
+    color: rgb(19, 19, 129);
+}
+main{
+    width: 70%;
+}
+.container{
+    display: flex;
+    flex-wrap: wrap;
     gap: 10px;
+    justify-content: space-between;
+}
+.article{
+    border: 1px thin solid black;
+    border-radius: 10px;
+    padding: 10px;
+    width: 310px;
+    overflow: hidden;
+    background-color: bisque;
+    box-shadow: 3px 3px 2px rgba(180, 180, 180, 0.5);  
+}
+
+.article img{
+    width: 100%;
+}
+
+.article h2{
+    margin: 0;
+}
+.article p{
+    display: block;
+    padding: 10px;
+    width: 100%;
+    margin-bottom: 0 auto 5px auto;
+    border-radius: 5px;
+    color: rgb(19, 19, 129);
+}
+
+
+/* page3 */
+
+.form-row, .check-row{
+    margin: 10px 0;
+    display: flex;
+    gap: 10px;
+    
+}
+
+.form-row input:not([type="submit"]){
+    padding: 5px;
+    background-color: rgb(236, 224, 224);
+}
+
+.form-row input[type="submit"]{
+    padding: 5px;
+    background-color:rgb(240, 170, 58);
+}
+.form-row select,
+.form-row textarea {
+    padding: 20px;
+    background-color: rgb(236, 224, 224);
+}
+.form-row select:focus,
+.form-row textarea:focus {
+    background-color: white;
+    border: 2px solid rgb(241, 158, 40);
+}
+.form-row input:focus{
+    padding: 10px;
+    background-color: white;
+}
+.form-row label{
+    width: 150px;
+    text-align: right;
+}
+
+.spacer{
+    width: 150px;
+    text-align: right;
+}
+input{
+   
+   border-radius: 5px;
+}
+textarea{
+    border-radius: 5px;
+    box-shadow: 5px 5px 3px rgb(249, 170, 90);
+}
+fieldset{
+    border: thin solid rgb(231, 171, 98);
+    box-shadow: 5px 5px 3px gray;
+    background-color: rgb(242, 214, 172);
+    border-radius: 5px;
+}
+legend{
+    border: thin solid rgb(235, 172, 85);
+    background-color:rgb(227, 156, 15);
+    border-radius: 5px;
+}
+.message {
+    color: green;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px;
+}
+
+
+@media only screen and (max-width: 600px){
+    .form-row, .check-row{
+        flex-direction: column;
+    }
+    .form-row label{
+        text-align: left;
+    }
+    .spacer{
+        text-align: left;
+    }
+    .form-row input[type="submit"] {
+        width: 100%;
+        padding: 15px;
+        font-size: 18px;
+    }
+}
+
+/* page4 */
+
+
+#dance{
+    border: 1px solid black;
+    border-spacing: 0;
+}
+
+#dance th, td{
+    border: 1px solid black;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 10px;
+}
+#dance tbody th, #dance thead th {
+  background-color: rgb(84, 143, 226);
+  color:black;
+}
+td {
+  vertical-align: middle;
+}
+caption {
+  caption-side: bottom;
+}
+#dance tbody{
+    background-color: white;
+}
+
+/* #dance tbody tr:nth-child(even) {
+    background-color:rgb(106, 225, 238);
+} */
+#dance tbody tr td:last-child{
+    text-align: center;
+}
+.tablediv {
+    overflow: auto;  
+}
+table {
+    width: 100%;
+    padding: 20px;
+    margin: 0;
+}
+th, td {
+    padding: 10px;
+    text-align: left;
+}
+caption {
+    caption-side: top;
+    padding: 10px;
+    text-align: left;
+}
+.tablediv {
+    width: 100%;
+
+}
+
+.parent4{
+    display: flex;
+    gap: 10px;
+    
+}
+
+.sister{
+    border: 1px solid  rgb(158, 148, 137);
+    box-shadow: 3px 3px 2px rgba(180, 180, 180, 0.5);
+    margin: 10px;
+    background-color: white;
+    padding: 10px;
+    width: 70%;
+}
+
+@media ONLY screen AND (max-width: 680px){
+    .parent4{
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+    .sister{
+        width: 100%;
+    }
+    .tablediv{
+        width: auto;
+    }
+
+}
+
+/* page5 */
+.parent{
+    display: flex;
+}
+
+
+
+
+
+@media ONLY screen AND (max-width: 680px){
+    .parent{
+        flex-direction: column-reverse;
+        align-items: center;
+        
+    }
+    .parent2{
+        flex-direction: column;
+        align-items: center;
+        
+    }
+    
+    .sidebar{
+        width: 100%;
+        
+    }
+    main{
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+    }
+    .mommy{
+        width: 100%;
+    }
+    nav{
+        flex-direction: column;
+        width: 100%;
+    }
+    h1{
+        width: 100%;
+    }
+
+
 }
 
 
