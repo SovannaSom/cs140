@@ -3,7 +3,9 @@ body{
     background-color: rgb(248, 237, 217);
 }
 
-
+iframe{
+    border: 0;
+}
 
 img {
     max-width: 100%;
@@ -40,6 +42,7 @@ nav a:hover{
     background-color: white;
 }
 
+
 /* homepage */
 
 main{
@@ -72,7 +75,7 @@ main{
    width: 100%; 
 }
 
-.pic1{
+.pic1 {
     width: 100%;
     display:flex;
     flex-direction: row;
@@ -82,6 +85,7 @@ main{
 }
 
 /* page2 */
+
 .parent2{
     display: flex;
 }
@@ -94,7 +98,7 @@ main{
 ul {
     color: rgb(19, 19, 129);
 }
-main{
+main {
     width: 70%;
 }
 .container{
@@ -245,9 +249,6 @@ caption {
     background-color: white;
 }
 
-/* #dance tbody tr:nth-child(even) {
-    background-color:rgb(106, 225, 238);
-} */
 #dance tbody tr td:last-child{
     text-align: center;
 }
@@ -345,6 +346,23 @@ caption {
     nav a{
         padding: 10px;
         font-size: 20px;
+    }
+    
+
+    figure {
+        margin: 0;
+    }
+
+    figure, .article, textarea {
+        max-width: 100%;
+    }
+
+    .check-row {
+        flex-wrap: wrap;
+    }
+
+    .sister {
+        margin: 10px 0;
     }
 
 }
